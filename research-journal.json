@@ -1,6 +1,53 @@
 {
   "reports": [
     {
+      "date": "2026-11-27",
+      "windowStart": "2026-11-13",
+      "summary": "Zwei relevante Nachträge aus dem überlappenden Suchfenster: Roboterfisch-Bahnregelung mit Seeversuchen (18.11.) und akustische Klassifikation brechender Wellen im Labor (16.11.). Keine zusätzliche Erstveröffentlichung nach dem letzten Bericht vom 20.11. verifiziert. Wegen gesperrter Verlagszugriffe ist dies keine vollständige Entwarnung bezüglich neuer Arbeiten.",
+      "searchNotes": "Recherche bis 27.11.2026; letzter Bericht 20.11., sieben Tage Überlappung ab 13.11. Web- und Literaturrecherche zu Roboterfisch/Servo, schwimmenden Sensoren/ESP32, Druck/Tiefe/IMU und Unterwasserakustik. Abgleich mit allen neun bisherigen DOI-/arXiv-IDs, keine Dubletten ergänzt. Erst-Onlinedatum: Wang über PubMed epublish 18.11.; Shtremel über Verlagsseite Published 16.11. Keine Preprints unter den aufgenommenen Nachträgen. OmniFish bereits erfasst. KUFish-II und Action-conditioned dynamics learning nicht als neue Arbeiten gezählt: ältere SSRN-Vorversionen vom 19.12.2025 bzw. 17.06.2026; aktuelles Heftdatum 15.11. belegt keine Erstveröffentlichung. Weitere Elsevier-Treffer mit Heftdatum 30.11. mangels verifiziertem Erst-Onlinedatum zurückgestellt. IOP-Volltext und einzelne Elsevier-Seiten nicht zugänglich; Recherche dadurch teilweise eingeschränkt. Für Druck-Tiefenmessung, Encoderrolle und ESP32/Arduino keine zusätzliche zeitlich verifizierte Primärarbeit aufgenommen. Projektnutzen und vorgeschlagene Tests sind Ableitungen, keine durchgeführten Projektversuche.",
+      "papers": [
+        {
+          "id": "10.1088/1748-3190/aebdf1",
+          "title": "Bioinspired trajectory tracking control of an underactuated robotic fish using prescribed-time and prescribed-performance control",
+          "authors": "Xinqi Wang, Ming Wang, Xinyang Liu, Sida Pan, Feige Wang, Junzhi Yu",
+          "published": "2026-11-18",
+          "tags": [
+            "Robo-Fisch",
+            "Antrieb",
+            "Servo",
+            "IMU"
+          ],
+          "status": "Begutachteter Journalartikel · Nachtrag · Autorenabstract geprüft",
+          "level": "Feldversuch",
+          "novelty": "Dreigelenkiger Fisch: gekoppelte rhythmische Ansteuerung mit Bahnführung, Beobachter und zeitlich beschränkter Regelung; seitliche Führung erfolgt über Körper- und Kursbewegung.",
+          "evidence": "PubMed-Autorenabstract geprüft, IOP-Volltext gesperrt. Simulation, UE5 und Seeversuche berichtet. Nur zwei verfügbare Seeläufe: Positions-RMSE 0,3768 m gerade und 0,2600 m kreisförmig. Keine breite Robustheitsvalidierung daraus ableitbar.",
+          "use": "Ableitung: Servoschwanz-Rhythmus und IMU-Kursführung getrennt abstimmen. Übertragbarkeit auf einen Servo und ESP32/Arduino ist nicht nachgewiesen; keine Aussage zu Tiefe oder Encoderrolle.",
+          "test": "Zuerst Servoamplitude/Frequenz und IMU-Kurs mit externer Positionsreferenz synchron protokollieren; mehrere Geradeaus- und Kreisfahrten vergleichen.",
+          "url": "https://doi.org/10.1088/1748-3190/aebdf1",
+          "baseline": false
+        },
+        {
+          "id": "10.1007/s42286-026-00156-7",
+          "title": "Acoustic Signature-Based Methodology for Classifying Breaking Waves",
+          "authors": "Margarita Shtremel, Haoyun Zhang, Dan Liberzon",
+          "published": "2026-11-16",
+          "tags": [
+            "Smart-Float",
+            "Akustik",
+            "IMU"
+          ],
+          "status": "Begutachteter Journalartikel · Nachtrag · Volltext geprüft",
+          "level": "Laborexperiment",
+          "novelty": "Zwei akustische Merkmale – Anteil tieffrequenter Energie und Signaldauer – unterscheiden zwei Arten brechender Wellen.",
+          "evidence": "Verlagsvolltext geprüft. 225 Laborereignisse, 94,2 % kreuzvalidierte Klassifikationsgenauigkeit. Keine unabhängige Feldvalidierung; Schallenergie streut stark gegenüber dissipierter Wellenenergie. Keine Kommunikationsverbindung untersucht.",
+          "use": "Indirekte Ableitung: Wellenlärm als mögliche Störquelle der akustischen Fisch-Float-Verbindung erfassen. Die Klassifikationsleistung gilt nicht für das Projekt; keine direkte Tiefen- oder Encoderkalibrierung.",
+          "test": "Hydrofon, IMU und bekannte Sendesignale bei ruhigem und bewegtem Wasser synchron aufnehmen; Paketverluste und Störsignaturen vergleichen, bevor Filter auf ESP32 implementiert werden.",
+          "url": "https://doi.org/10.1007/s42286-026-00156-7",
+          "baseline": false
+        }
+      ]
+    },
+    {
       "date": "2026-11-20",
       "windowStart": "2026-11-06",
       "summary": "Drei relevante Ergänzungen: OmniFish (18.11.) erprobt einen Seilzugservo mit veränderlicher Körpersteifigkeit; eine akustische Ortungsarbeit (17.11.) zeigt Möglichkeiten und Grenzen bei Mehrwegeausbreitung; ein nachträglich gefundener ESP32-S3-Bojenversuch (12.11.) liefert Hinweise zu Messdatensicherung und Energiebedarf. Neue Experimente des eigenen Projekts sind damit nicht nachgewiesen.",
