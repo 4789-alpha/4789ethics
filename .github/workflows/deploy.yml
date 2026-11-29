@@ -22,7 +22,7 @@ jobs:
         run: node --test test/bsvrb-club.test.mjs
       - run: npm run bundle-interface
       - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v4
         with:
           path: '.'
   deploy:
